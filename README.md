@@ -2,7 +2,7 @@
 
 Este repositório faz parte do meu portfólio e reúne os registros da participação da nossa turma do curso Técnico em Informática para Internet no Mundo SENAI 2026, realizado no SESI SENAI de Varginha, Minas Gerais.
 
-![Equipe e maquete apresentada no evento](imagens/equipe.webp)
+<img width="877" height="468" alt="image" src="https://github.com/user-attachments/assets/ec4a0f09-458e-4a2c-859b-7ee56b5fe56f" />
 
 ## Nosso projeto
 
